@@ -1,0 +1,8 @@
+C:\Users\5m\Desktop\warcaby\warcaby\bin\Debug\warcaby.exe.config
+C:\Users\5m\Desktop\warcaby\warcaby\bin\Debug\warcaby.exe
+C:\Users\5m\Desktop\warcaby\warcaby\bin\Debug\warcaby.pdb
+C:\Users\5m\Desktop\warcaby\warcaby\obj\Debug\warcaby.csproj.AssemblyReference.cache
+C:\Users\5m\Desktop\warcaby\warcaby\obj\Debug\warcaby.csproj.CoreCompileInputs.cache
+C:\Users\5m\Desktop\warcaby\warcaby\obj\Debug\warcaby.exe
+C:\Users\5m\Desktop\warcaby\warcaby\obj\Debug\warcaby.pdb
+C:\Users\5m\Desktop\warcaby\warcaby\obj\Debug\warcaby.exe.config
